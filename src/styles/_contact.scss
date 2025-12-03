@@ -1,0 +1,55 @@
+@import 'variables';
+
+.contact { padding: 48px 0; }
+
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 320px;
+  gap: 24px;
+}
+
+.contact-form input, .contact-form textarea {
+  width: 100%;
+  padding: 12px;
+  margin-bottom: 12px;
+  border: 1px solid #e6e6e9;
+  border-radius: 6px;
+  font-size: 15px;
+}
+.contact-form textarea { min-height: 120px; resize: vertical; }
+
+.contact-form button {
+  padding: 12px 18px;
+  border: 0;
+  cursor: pointer;
+  background: $accent;
+  color: white;
+  border-radius: 6px;
+  font-weight: 600;
+}
+
+/* Contact info box */
+.contact-info {
+  background: #fafafa;
+  padding: 16px;
+  border-radius: 8px;
+  color: $muted;
+}
+
+/* Tablet */
+@media (max-width: 992px) {
+  .contact-grid { grid-template-columns: 1fr 280px; }
+}
+
+/* Mobile: stack form and contact info */
+@media (max-width: 768px) {
+  .contact-grid { grid-template-columns: 1fr; }
+  .contact-info { margin-top: 8px; }
+  .contact-form input, .contact-form textarea { font-size: 14px; }
+  .contact-form button { width: 100%; }
+}
+
+/* Very small phones */
+@media (max-width: 420px) {
+  .contact-form textarea { min-height: 100px; }
+}

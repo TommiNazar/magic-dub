@@ -1,0 +1,57 @@
+@import 'variables';
+
+.hero {
+  padding: 56px 0;
+  background: linear-gradient(180deg,#fff 0%, #fafafa 100%);
+}
+
+.hero-inner {
+  display: grid;
+  grid-template-columns: 300px 1fr;
+  gap: 28px;
+  align-items: center;
+}
+
+.hero-logo {
+  width: 300px;
+  height: 300px;
+  object-fit: contain;
+  margin: 0 auto;
+}
+
+.hero-right h1 {
+  font-size: 34px;
+  line-height: 1.06;
+}
+.muted { color: $muted; }
+
+/* Tablet */
+@media (max-width: 992px) {
+  .hero-inner { grid-template-columns: 220px 1fr; gap: 18px; }
+  .hero-logo { width: 220px; height: 220px; }
+  .hero-right h1 { font-size: 28px; }
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+  .hero {
+    padding: 36px 0;
+  }
+  .hero-inner {
+    grid-template-columns: 1fr;
+    text-align: center;
+  }
+  .hero-logo {
+    width: 180px;
+    height: 180px;
+    margin-bottom: 12px;
+  }
+  .hero-right h1 { font-size: 22px; }
+  .muted { font-size: 14px; }
+}
+
+/* Very small phones */
+@media (max-width: 420px) {
+  .hero-logo { width: 140px; height: 140px; }
+  .hero-right h1 { font-size: 20px; }
+}

@@ -1,0 +1,17 @@
+@import 'variables';
+
+.footer {
+  border-top: 1px solid #eee;
+  padding: 18px 0;
+  color: $muted;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+/* Mobile: stack */
+@media (max-width: 480px) {
+  .footer-inner { flex-direction: column; gap: 8px; text-align: center; }
+}

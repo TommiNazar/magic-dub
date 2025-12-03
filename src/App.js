@@ -1,23 +1,25 @@
-import logo from './logo.svg';
-import './App.css';
+import React, { useState } from 'react';
+import Navbar from './components/Navbar';
+import Hero from './components/Hero';
+import About from './components/About';
+import Work from './components/Work';
+import Contact from './components/Contact';
+import Footer from './components/Footer';
+import { translations } from './translations';
 
 function App() {
+  const [lang, setLang] = useState('en');
+
   return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.js</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
+    <div className="app">
+      <Navbar lang={lang} setLang={setLang} />
+      <main>
+        <Hero t={translations[lang]} />
+        <About t={translations[lang]} />
+        <Work t={translations[lang]} />
+        <Contact t={translations[lang]} />
+      </main>
+      <Footer t={translations[lang]} />
     </div>
   );
 }
